@@ -1,4 +1,5 @@
 import './style.css'
+import { startLogo3D } from './logo3d'
 import { businessImages, productImages, workshopVideos } from './media'
 
 const app = document.querySelector<HTMLDivElement>('#app')
@@ -247,6 +248,7 @@ app.innerHTML = `
   </div>
 `
 
+startLogo3D()
 const lightbox = document.createElement('div')
 lightbox.className = 'ddm-lightbox'
 lightbox.innerHTML = '<button class="lightbox-close" aria-label="Cerrar">×</button><img alt="Imagen ampliada">'
